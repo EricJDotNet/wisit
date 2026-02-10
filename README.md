@@ -31,7 +31,7 @@ Where  is the player's eye level and  is the reach distance.
 
 ### For Players
 
-1. Download the latest `WISIT.jar` from the [Releases](https://www.google.com/search?q=https://github.com/YourUsername/YourRepo/releases) page.
+1. Download the latest `WISIT.jar` from the [Releases](https://github.com/ericjdotnet/wisit/releases) page.
 2. Ensure you have the correct version of **NeoForge** (or Forge/Fabric depending on build) installed.
 3. Place the `.jar` file into your `%appdata%/.minecraft/mods` folder.
 4. Point, look, and never ask "What is it?" again.
