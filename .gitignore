@@ -1,0 +1,6 @@
+/build/
+/.gradle/
+/bin/
+/run/
+.DS_Store
+*.log
